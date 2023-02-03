@@ -1,0 +1,1 @@
+This project was dome in grade 9 as part of the ICS2OT class - Introduction to Computer Studies.
